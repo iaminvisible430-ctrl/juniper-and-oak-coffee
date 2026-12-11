@@ -1,0 +1,6 @@
+import { ArrowUpRight } from 'lucide-react';
+import Reveal from '../components/Reveal.jsx';
+import SectionHeading from '../components/SectionHeading.jsx';
+export default function Story() {
+ return <section className="story section-pad" id="story"><div className="container story-grid"><Reveal><SectionHeading eyebrow="A PLACE TO PAUSE" title={<>Not just a coffee.<br/><em>A daily ritual.</em></>}/><p className="story-copy">We believe the best things happen when you slow down. A conversation that runs long. The first sip on a rainy morning. A familiar face behind the counter.</p><p className="story-copy muted">That’s why we work with small farms, roast in thoughtful batches, and make every cup like it matters. Because it does.</p><a className="text-link" href="#visit">A LITTLE MORE ABOUT US <ArrowUpRight size={15}/></a></Reveal><Reveal delay={.15} className="story-visual"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=85" alt="Barista preparing a pour-over coffee"/><div className="image-caption"><span>01 / THE CRAFT</span><span>Made slowly. Enjoyed fully.</span></div><div className="round-stamp">GOOD<br/>THINGS<br/><i>TAKE</i><br/>TIME</div></Reveal></div></section>;
+}

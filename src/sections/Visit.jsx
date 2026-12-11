@@ -1,0 +1,6 @@
+import { ArrowUpRight, Clock3, MapPin, Instagram } from 'lucide-react';
+import Reveal from '../components/Reveal.jsx';
+import SectionHeading from '../components/SectionHeading.jsx';
+export default function Visit() {
+ return <section className="visit section-pad" id="visit"><div className="container visit-grid"><Reveal><SectionHeading eyebrow="YOUR TABLE IS WAITING" title={<>Come as<br/><em>you are.</em></>}/><p className="visit-copy">Find us tucked just around the corner. Bring a book, bring a friend, or just bring yourself.</p><a className="visit-button" href="https://maps.google.com/?q=coffee+shop+near+me" target="_blank" rel="noreferrer">GET DIRECTIONS <ArrowUpRight size={16}/></a></Reveal><Reveal delay={.15}><div className="visit-details"><div><MapPin/><span><b>FIND OUR LITTLE CORNER</b><p>18 Willow Lane, East Village<br/>Brooklyn, NY 11211</p></span></div><div><Clock3/><span><b>WHEN THE DOORS ARE OPEN</b><p>Mon – Fri &nbsp; 7am – 6pm<br/>Sat – Sun &nbsp; 8am – 5pm</p></span></div><div><Instagram/><span><b>LET'S BE FRIENDS</b><p>@juniperandoak.coffee</p></span></div></div></Reveal></div></section>;
+}

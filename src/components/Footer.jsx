@@ -1,0 +1,2 @@
+import { ArrowUpRight } from 'lucide-react';
+export default function Footer(){return <footer className="footer"><div className="container footer-main"><a className="footer-logo" href="#top">J<span>&</span>O</a><p>Make room for<br/><em>good things.</em></p><a href="#top" className="back-top">BACK TO TOP ↑</a></div><div className="container footer-bottom"><span>© 2025 JUNIPER & OAK COFFEE</span><span>GOOD COFFEE, GOOD COMPANY.</span><a href="https://instagram.com" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div></footer>}
